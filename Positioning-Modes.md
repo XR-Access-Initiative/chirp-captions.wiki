@@ -1,0 +1,4 @@
+Chirp supports the following caption positioning modes. New positioning modes can be added by extending the [CaptionRenderer](https://github.com/XR-Access-Initiative/chirp-captions/blob/main/Runtime/Scripts/Rendering/CaptionRenderer.cs) base class.
+
+## Head locked
+In head locked mode, captions are 'locked' to the user's view, and follow the user's gaze when they look around. Captions appear at a fixed position in the lower half of the user's view. Captions render at an adjustable distance from the user, and they appear on top of all objects irrespective of how close or far away the objects are.
