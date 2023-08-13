@@ -25,7 +25,7 @@ The following caption options are available in Chirp. There are common options t
 | Canvas Scale | Scale factor that is applied to the Canvas component on which captions are rendered. |
 | Lock Z Rotation | If enabled, captions do not tilt along the Z axis to match the user's head tilt. |
 | Caption Layer Name | The Unity layer name that is applied to captions. This needs to match the name of the layer that is manually created when Chirp is added to a project. |
-| Reposition Delay | Delay after which captions are re-positioned to fit the Safe Area when a new caption is added. |
+| Reposition Delay | Delay after which captions are re-positioned to fit the [Safe Area](https://github.com/XR-Access-Initiative/chirp-captions/wiki/Concepts#safe-area) when a new caption is added. |
 | Caption Move Duration | Duration of animation when captions are re-positioned. |
 | Caption Gap | Gap between two separate captions. |
 | Reserved Space Lines | Number of lines that are left blank at the bottom of the Safe Area. This is to accommodate new captions without frequent re-positioning. |
