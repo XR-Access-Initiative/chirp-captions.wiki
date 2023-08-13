@@ -1,4 +1,4 @@
-The following caption options are available in Chirp. There are common options that apply to all positioning modes, and options that are specific to each positioning mode.
+The following caption options are available in Chirp. There are common options that apply to all positioning modes, and options that are specific to each positioning mode. Caption options can be set in the Editor using the inspector or during runtime via a script.
 
 ## Common Options
 
